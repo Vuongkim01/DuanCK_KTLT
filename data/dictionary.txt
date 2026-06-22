@@ -1,0 +1,65 @@
+ability|khả năng|She has the ability to solve problems|skill,capability
+airport|sân bay|The airport is crowded today|terminal,airfield
+apple|quả táo|An apple a day\, keeps the doctor away|fruit
+artist|nghệ sĩ|The artist painted a landscape|creator,painter
+banana|quả chuối|A yellow banana|fruit,plantain
+beach|bãi biển|We walked along the beach|shore,coast
+bicycle|xe đạp|He rides a bicycle to school|bike,cycle
+bridge|cây cầu|The bridge crosses the river|overpass,viaduct
+cabinet|cái tủ \\ tủ đồ||
+camera|máy ảnh|She bought a new camera|photograph device,cam
+castle|lâu đài|The castle stands on a hill|fortress,palace
+cat|con mèo|The cat sat|None
+cloud|đám mây|Dark clouds cover the sky|mist,vapor
+coffee|cà phê|I drink coffee every morning|espresso,beverage
+doctor|bác sĩ|The doctor examined the patient|physician,medic
+dog|con chó|The dog barks loudly|hound,canine
+dream|giấc mơ|I had a strange dream|vision,fantasy
+elephant|con voi|An elephant has a trunk|mammal,pachyderm
+energy|năng lượng|Solar energy is renewable|power,strength
+family|gia đình|My family supports me|relatives,household
+forest|rừng|The forest is home to many animals|woods,jungle
+frog|con ếch|The frog jumps|amphibian,toad
+future|tương lai|We should plan for the future|prospect,destiny
+grape|quả nho|A bunch of grapes|fruit,berry
+guitar|đàn guitar|He plays the guitar well|instrument,stringed
+health|sức khỏe|Exercise improves health|wellness,fitness
+hello|xin chào|hello world|hi
+holiday|kỳ nghỉ|We enjoyed our holiday|vacation,break
+house|ngôi nhà|I live in a big house|home,residence
+ice|nước đá|The ice is cold|frozen water,cube
+internet|mạng internet|The internet connects people|network,web
+journey|hành trình|The journey took three days|trip,voyage
+juice|nước ép|Apple juice is sweet|drink,beverage
+kitchen|nhà bếp|She is cooking in the kitchen|cookroom,galley
+kite|cái diều|Flying a kite|toy,glider
+language|ngôn ngữ|English is an international language|speech,tongue
+library|thư viện|The library has many books|bookhouse,archive
+market|chợ|The market opens early|bazaar,fair
+mountain|núi|The mountain is covered with snow|peak,hill
+music|âm nhạc|Music helps people relax|melody,harmony
+nature|thiên nhiên|Nature is beautiful in spring|environment,wilderness
+ocean|đại dương|The ocean is vast|sea,waters
+office|văn phòng|She works in an office|workplace,bureau
+painting|bức tranh|The painting is expensive|artwork,portrait
+planet|hành tinh|Earth is a planet|world,celestial body
+quality|chất lượng|The product has high quality|standard,grade
+rainbow|cầu vồng|A rainbow appeared after the rain|spectrum,arc
+rock|hòn đá||stone,hard
+science|khoa học|Science explains natural phenomena|knowledge,research
+shadow|bóng râm|The tree casts a shadow|shade,silhouette
+ship|con tàu|The ship sailed across the sea|vessel,boat
+silver|bạc|The ring is made of silver|metal,argent
+skin|da \| hon hop|I have a skin|
+smile|nụ cười|Her smile is warm|grin,beam
+snow|tuyết|Snow fell all night|frost,ice crystals
+speech|bài phát biểu|The speech inspired everyone|address,talk
+station|nhà ga|Meet me at the station|terminal,stop
+success|thành công|Hard work leads to success|achievement,victory
+sunrise|bình minh|We watched the sunrise|dawn,daybreak
+technology|công nghệ|Technology changes rapidly|innovation,engineering
+travel|du lịch|I love to travel abroad|tour,journey
+university|trường đại học|She studies at a university|college,institute
+victory|chiến thắng|The team celebrated its victory|triumph,success
+weather|thời tiết|The weather is pleasant today|climate,conditions
+wisdom|sự khôn ngoan|Wisdom comes with experience|insight,knowledge

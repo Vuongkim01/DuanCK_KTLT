@@ -1,0 +1,2 @@
+banana|quả chuối|A yellow banana|fruit,plantain
+ice|nước đá|The ice is cold|frozen water,cube
